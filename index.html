@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="pageTitle">الدعم الفني - منصة الاستقامة</title>
+    <meta name="description" id="metaDesc" content="صفحة الدعم الفني لمنصة الاستقامة. تواصل معنا للحصول على المساعدة.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1A2B4C;
+            --primary-light: #2D4373;
+            --primary-soft: rgba(26, 43, 76, 0.04);
+            --primary-border: rgba(26, 43, 76, 0.15);
+            --bg: #ffffff;
+            --text: #1a1a1a;
+            --text-secondary: #4a4a4a;
+            --title-color: var(--primary);
+            --section-title: var(--primary);
+            --contact-bg: #f8f9f2;
+            --contact-border: #e0e0d0;
+            --link: var(--primary);
+            --meta: #666;
+            --font-size-base: 18px;
+            --font-size-title: 2.2rem;
+            --font-size-section: 1.6rem;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Tajawal', 'Segoe UI', sans-serif;
+            line-height: 1.9;
+            font-size: var(--font-size-base);
+            direction: rtl;
+            text-align: right;
+            padding: 20px;
+            -webkit-font-smoothing: antialiased;
+        }
+        body.ltr {
+            direction: ltr;
+            text-align: left;
+        }
+        .container {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 40px 30px;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.04);
+            border: 1px solid #f0f0f0;
+        }
+        .title {
+            font-size: var(--font-size-title);
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--title-color);
+            text-align: center;
+            letter-spacing: -0.5px;
+        }
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--meta);
+            text-align: center;
+            margin-bottom: 45px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #eee;
+        }
+        .section {
+            margin: 45px 0;
+        }
+        .section-title {
+            font-size: var(--font-size-section);
+            font-weight: 700;
+            color: var(--section-title);
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+            border-bottom: 2px solid var(--primary-border);
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            right: 0;
+            width: 60px;
+            height: 2px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        body.ltr .section-title::after {
+            left: 0;
+            right: auto;
+        }
+        .contact-card {
+            background: var(--primary-soft);
+            border: 1px solid var(--primary-border);
+            border-radius: 14px;
+            padding: 30px;
+            margin: 35px 0 25px;
+            text-align: center;
+        }
+        .contact-card p {
+            margin: 12px 0;
+            font-size: 1.1rem;
+        }
+        .contact-card .email-large {
+            font-size: 1.4rem;
+            font-weight: 700;
+            direction: ltr;
+            display: inline-block;
+        }
+        a {
+            color: var(--link);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.2s;
+        }
+        a:hover {
+            color: var(--primary-light);
+            text-decoration: underline;
+        }
+        ul {
+            list-style-type: disc;
+            padding-right: 28px;
+            margin: 18px 0;
+        }
+        body.ltr ul { padding-right: 0; padding-left: 28px; }
+        li {
+            margin-bottom: 14px;
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+        }
+        p {
+            margin-bottom: 18px;
+            font-size: 1.05rem;
+            color: var(--text-secondary);
+        }
+        strong {
+            color: var(--text);
+            font-weight: 700;
+        }
+        .lang-switch {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1rem;
+            font-weight: 500;
+        }
+        .lang-switch a {
+            margin: 0 10px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            background: var(--primary-soft);
+            transition: background 0.2s, color 0.2s;
+        }
+        .lang-switch a:hover {
+            background: var(--primary);
+            color: white;
+            text-decoration: none;
+        }
+        .icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        @media (max-width: 600px) {
+            body {
+                font-size: 16px;
+                padding: 10px;
+            }
+            .container {
+                padding: 25px 18px;
+            }
+            .title {
+                font-size: 1.8rem;
+            }
+            .section-title {
+                font-size: 1.3rem;
+            }
+            .contact-card .email-large {
+                font-size: 1.1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<main class="container" id="content">
+    <!-- المحتوى سيملأ بواسطة JavaScript -->
+</main>
+
+<script>
+(function() {
+    const hash = window.location.hash;
+    const isEnglish = hash === '#/en';
+
+    document.body.className = isEnglish ? 'ltr' : '';
+    document.documentElement.lang = isEnglish ? 'en' : 'ar';
+    document.documentElement.dir = isEnglish ? 'ltr' : 'rtl';
+
+    const strings = {
+        ar: {
+            title: 'الدعم الفني - منصة الاستقامة',
+            meta: 'صفحة الدعم الفني لمنصة الاستقامة. تواصل معنا للحصول على المساعدة.',
+            switch: '<a href="#/">العربية</a> <a href="#/en">English</a>',
+            heading: 'الدعم الفني',
+            subtitle: 'نحن هنا لمساعدتك. تواصل معنا عبر أي من الوسائل التالية.',
+            contactTitle: 'معلومات التواصل',
+            emailLabel: 'البريد الإلكتروني للدعم',
+            websiteLabel: 'الموقع الإلكتروني',
+            responseTitle: 'موعد الرد',
+            responseText: 'نسعى للرد على جميع الاستفسارات خلال 24 ساعة عمل، ما عدا أيام العطل الرسمية.',
+            infoTitle: 'معلومات قد تحتاجها قبل التواصل',
+            infoLi1: 'تأكد من ذكر اسم التطبيق ووصف المشكلة بوضوح.',
+            infoLi2: 'إن كنت تواجه مشكلة تقنية، اذكر نوع جهازك ونظام التشغيل.',
+            infoLi3: 'للاستفسارات حول المحتوى، اذكر اسم الدرس أو الصوتية تحديداً.',
+            infoLi4: 'نرحب بمقترحاتك لتطوير التطبيق وتحسينه.',
+            footer: 'فريق منصة الاستقامة'
+        },
+        en: {
+            title: 'Support - Al-Istiqamah Platform',
+            meta: 'Al-Istiqamah Support Page. Contact us for assistance.',
+            switch: '<a href="#/">العربية</a> <a href="#/en">English</a>',
+            heading: 'Support',
+            subtitle: 'We are here to help. Reach out to us through any of the channels below.',
+            contactTitle: 'Contact Information',
+            emailLabel: 'Support Email',
+            websiteLabel: 'Website',
+            responseTitle: 'Response Time',
+            responseText: 'We strive to respond to all inquiries within 24 business hours, excluding public holidays.',
+            infoTitle: 'Information You May Need Before Contacting Us',
+            infoLi1: 'Please mention the app name and describe the issue clearly.',
+            infoLi2: 'If you are facing a technical issue, include your device type and operating system.',
+            infoLi3: 'For content-related inquiries, specify the lesson or audio title.',
+            infoLi4: 'We welcome your suggestions for improving the app.',
+            footer: 'Al-Istiqamah Platform Team'
+        }
+    };
+
+    const s = strings[isEnglish ? 'en' : 'ar'];
+
+    document.getElementById('pageTitle').textContent = s.title;
+    document.getElementById('metaDesc').setAttribute('content', s.meta);
+
+    document.getElementById('content').innerHTML = `
+        <article>
+            <div class="lang-switch">${s.switch}</div>
+            <header>
+                <div class="icon">💬</div>
+                <h1 class="title">${s.heading}</h1>
+                <p class="subtitle">${s.subtitle}</p>
+            </header>
+
+            <div class="contact-card">
+                <h2 class="section-title" style="border-bottom:none; margin-bottom:20px;">${s.contactTitle}</h2>
+                <p><strong>${s.emailLabel}:</strong><br><span class="email-large"><a href="mailto:info@istaqim.app">info@istaqim.app</a></span></p>
+                <p style="margin-top:20px;"><strong>${s.websiteLabel}:</strong><br><a href="https://istaqim.app" target="_blank" rel="noopener noreferrer">https://istaqim.app</a></p>
+            </div>
+
+            <section class="section">
+                <h2 class="section-title">${s.responseTitle}</h2>
+                <p>${s.responseText}</p>
+            </section>
+
+            <section class="section">
+                <h2 class="section-title">${s.infoTitle}</h2>
+                <ul>
+                    <li>${s.infoLi1}</li>
+                    <li>${s.infoLi2}</li>
+                    <li>${s.infoLi3}</li>
+                    <li>${s.infoLi4}</li>
+                </ul>
+            </section>
+
+            <p style="text-align:center; margin-top:50px; color: var(--meta); font-weight:500;">${s.footer} 🤍</p>
+        </article>
+    `;
+})();
+</script>
+
+</body>
+</html>
